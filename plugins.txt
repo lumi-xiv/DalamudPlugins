@@ -1,0 +1,2 @@
+# One repository of lumi-xiv per line. Each one publishes its own pluginmaster.json with its releases.
+TouristAuto
