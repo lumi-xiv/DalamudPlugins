@@ -3,7 +3,7 @@
     "Author": "Lumi",
     "Name": "TouristAuto",
     "InternalName": "TouristAuto",
-    "AssemblyVersion": "0.1.0.3",
+    "AssemblyVersion": "0.1.0.4",
     "Description": "Helps you complete the sightseeing log, up to doing it for you.\nNeeds MappingTheRealm: type \"/tauto plugins\" to see what is missing.\n\n- Shows when each vista is available (Eorzea time and weather), with countdowns\n- Notifies you before a vista opens or closes (NotificationMaster or chat)\n- Adds markers for ARR vistas, coloured by state\n- Hides vistas you have not unlocked yet (ARR 21-80, expansion quests)\n- Opens vista locations on your map, distance to each vista in your zone\n- Travels to a vista and performs its emote\n- Tours the vistas you have not done, following their time and weather\n- Plays recorded jump puzzle routes\n\nBased on Tourist by Anna, maintained by foophoof, and TouristMod by alydev. EUPL-1.2.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/lumi-xiv/TouristAuto",
@@ -22,9 +22,10 @@
     "IconUrl": "https://raw.githubusercontent.com/lumi-xiv/TouristAuto/main/icon.png",
     "Punchline": "Finish your sightseeing log.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/lumi-xiv/TouristAuto/releases/download/v0.1.0.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/lumi-xiv/TouristAuto/releases/download/v0.1.0.3/latest.zip",
-    "LastUpdate": 1798768037,
-    "DownloadCount": 22
+    "DownloadLinkInstall": "https://github.com/lumi-xiv/TouristAuto/releases/download/v0.1.0.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/lumi-xiv/TouristAuto/releases/download/v0.1.0.4/latest.zip",
+    "LastUpdate": 1798773723,
+    "Changelog": "Added:\n- A heart in the title bar of the main window opens my Ko-fi page, if you want to leave a tip. Tips unlock nothing: everyone gets the same plugin",
+    "DownloadCount": 25
   }
 ]
