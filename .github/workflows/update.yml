@@ -26,6 +26,8 @@ jobs:
           ref: main
 
       - name: Build the list
+        env:
+          GITHUB_TOKEN: ${{ github.token }} # for the download counts: without it, the limit is shared with other runners
         run: python3 .github/update_list.py
 
       - name: Publish it if it changed
